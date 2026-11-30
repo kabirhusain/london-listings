@@ -1,31 +1,28 @@
 {
-  "generated_at": "2026-11-26T06:49:50+00:00",
+  "generated_at": "2026-11-30T12:32:17+00:00",
   "sources": [
     {
       "venue": "garden-cinema",
       "source": "Server-rendered homepage (https://www.thegardencinema.co.uk/)",
       "status": "ok",
-      "fetched_at": "2026-11-26T06:49:50+00:00",
-      "showings": 150
+      "fetched_at": "2026-11-30T12:32:17+00:00",
+      "showings": 163
     },
     {
       "venue": "cinema-museum",
       "source": "The Events Calendar REST API (https://cinemamuseum.org.uk/wp-json/tribe/events/v1/events)",
       "status": "ok",
-      "fetched_at": "2026-11-26T06:49:50+00:00",
-      "showings": 54
+      "fetched_at": "2026-11-30T12:32:17+00:00",
+      "showings": 51
     }
   ],
   "blurbs": {
     "film:abominable": "Yi is a teenager from Shanghai whose mother and grandma are overprotective of her in the absence of her father, while she yearns for adventure.",
     "film:age of innocence": "The Age of Innocence tells the story of Newland Archer, whose engagement to an innocent socialite binds him to the codes and rituals of his upbringing.",
     "film:all about my mother": "Pedro Almodóvar’s All About my Mother tells the story of how a woman (Cecilia Roth), struggling to get her life in order after her son’s (Eloy Azorín) death, is helped by a set of new friends.",
-    "film:american doctor": "Three American doctors volunteer in Gaza's overwhelmed hospitals.",
-    "film:ann vickers with film historian kim luperi author of pre code essentials": "Join Women & Cocaine and our extra special guest, film historian Kim Luperi, author of Pre-Code Essentials, who is visiting us from across the pond for a screening of one of Pre-Code Hollywood’s most fascinatingly unruly films.",
     "film:army of shadows": "The final Composing Cinema for 2026 celebrates Éric Demarsan's music for Jean-Pierre Melville's masterful Army of Shadows.",
     "film:arthur christmas": "How can Santa deliver billions of presents to the whole world in just one night? With an army of one million combat-style Field Elves and a vast, state-of-the-art control centre under the ice of the North Pole!",
     "film:audition": "Takashi Miike’s Audition follows a widower who orchestrates a staged casting process to meet a potential partner. The film centers on his fascination with the soft-spoken Asami, whose true nature gradually comes into question.",
-    "film:basketcase": "There’s a guy, he’s got a basket. Fore and more general boding permeate, social difficulties and problems with the neighbours ensue. The degradation and danger of Pre-Guilanni New York encapsulated in a wicker container. Cult low-rent trash comedy horror with a peculiar charm.",
     "film:bridal party in hardanger brudeferden i hardanger": "The film is a romantic drama about two lovers who are separated and only get reunited in their old age. It started a trend of national romanticism in Norwegian film.",
     "film:broken vein": "Greek Salad is delighted to present Broken Vein, Greece's nomination for Best International Feature at the 2027 Academy Awards. It will be the film's London Premiere.",
     "film:changeling": "The Changeling is included in our Haunted Christmas selection as a tribute to the director, the late Peter Medak.",
@@ -35,12 +32,11 @@
     "film:cleo snowtime": "During the school holidays, Luc and Sophie decide to have a massive snowball fight to claim the rights to a fort.",
     "film:creature with the atom brain and i married a monster from outer space": "Creature with the Atom Brain continues our ‘season within a season’ tribute to legendary producer Sam Katzman, and is teamed with the 1950’s sci-fi classic, I Married a Monster from Outer Space.",
     "film:dead": "The Dead is the personal selection of Garden Cinema curator George Crosthwait for our festive programme.",
-    "film:devils directors cut": "Censored for more than half a century, Ken Russell’s visionary masterpiece returns to the big screen fully restored and cut to Russell’s direction - the first publicly released version of the film as intended by the filmmaker.",
     "film:dracula and they have changed their face introduced by kim newman": "We are delighted that acclaimed author, critic and broadcaster Kim Newman, who ‘cut his teeth’ at the Gothique Film Society, will be joining us to introduce two rare ‘Dracula’ adaptations.",
     "film:dull ice flower": "UK premiere of the new restoration. Filmmaker in Focus: Mark Lee Ping-bing.",
     "film:early colour live": "A collaboration between legendary magic lanternists Jeremy and Carolyn Brooker, and the Kennington Bioscope, this unique evening will feature a fantasia of colour from the era of the magic lantern through to early cinema.",
+    "film:eye for an eye": "An Eye For An Eye unfolds like a real-life courtroom thriller where the stakes are life and death. Years after killing her abusive husband in self-defence, Tahereh faces execution unless she can pay the blood money demanded by her abuser’s family.",
     "film:fatherland": "Fatherland centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) - actress, writer and rally driver.",
-    "film:fjord": "A Norwegian woman (Renate Reinsve) and her devout Romanian husband (Sebastian Stan) relocate with their five children to a remote coastal town.",
     "film:flight of the red balloon": "Filmmaker in Focus: Mark Lee Ping-bing. Flight of the Red Balloon is Hou Hsiao-hsien’s first feature filmed outside Asia.",
     "film:force majeure": "Force Majeure was proposed for our Christmas programme by our very own Head of Membership & Events, Marloes Koot, who would like to watch this 'not traditionally Christmassy but extremely wintery' modern classic.",
     "film:ghost town": "In a Japanese coastal town still haunted by the 2011 tsunami, a taxi becomes a moving confession booth.",
@@ -52,6 +48,8 @@
     "film:julien donkey boy": "Harmony Korine’s Julien Donkey-Boy follows a schizophrenic young man adrift within a deeply dysfunctional family. Its use of grainy, digital video textures and elliptical, fragmented imagery blends abrasive immediacy with moments of unexpected tenderness.",
     "film:la bola negra": "La Bola Negra tells the story of three men whose lives are intimately connected through desire, pain and inheritance, across three different eras – 1932, 1937, and 2017.",
     "film:macabre": "On the 50th anniversary of the his death, a screening of the directorial debut of William Castle. A maniac attempts to drive a doctor over the edge by announcing that he has buried the physician’s daughter alive.",
+    "film:magellan": "16th century. Magellan, a young and ambitious Portuguese navigator, rebels against the power of the King, who doesn’t support his dream of discovering the world.",
+    "film:marama": "When a young Māori woman is summoned from New Zealand to North Yorkshire, she uncovers her horrific colonial heritage and is compelled to confront and destroy the titled Englishman who devastated her family…",
     "film:maverick the epic adventures of david lean": "David Lean was one of the greatest film directors of all time. He redefined what movies could be, but his singular vision and dogged determination to film the impossible gained him the reputation of being an obsessive maverick.",
     "film:minotaur": "Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful.",
     "film:miracle on 34th street": "A little girl discovers dreams do come true if you really believe. Six-year-old Susan (Mara Wilson) has doubts about childhood's most enduring miracle - Santa Claus.",
@@ -59,13 +57,12 @@
     "film:muppet christmas carol": "Michael Caine joins Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, musical version of the Charles Dickens’ classic tale.",
     "film:naza": "Shot at night on the rooftops of Tel Aviv, the film reveals in detail the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza.…",
     "film:penalty": "In this psychological drama, Lon Chaney plays `Blizzard’, a criminal mastermind set on two ambitions: to have his hordes loot the city of San Francisco and to exact the ultimate revenge on a surgeon who, in a medical error, amputated Blizzard’s legs when he was a boy.",
+    "film:persona": "Ingmar Bergman’s modernist masterpiece explores the volatile relationship between an actress and her nurse, charting the increasingly tense battle of wits between the chatty Alma (Bibi Andersson) and the mute Elisabet (Liv Ullmann), who are isolated together in a cottage on the…",
     "film:phantom of the paradise": "Faust, The Phantom of the Opera, The Picture of Dorian Grey are Frankensteined together by completely sane genius De Palma. Doo Wop, Surf, a grotesque based on Phil Spector, a Prison break, Glam rock and a pact with the Devil, this film really has it all.",
     "film:pinocchio subbed": "CinemaItaliaUK in partnership with the Italian Cultural Institute present Matteo Garrone's Pinocchio. In this live-action adaptation of the beloved fairytale, old woodcarver Geppetto creates a wooden puppet, Pinocchio, who magically comes to life.",
-    "film:programmers of tomorrow film festival all dayer": "The Cinema of Tomorrow presents an all-day film festival in which 3 people/collectives will screen films in public for the 1st time on the Cinema Museum big screen, and the audience gets 3 shows for the price of 1!!",
     "film:railway children": "Adapted from the classic children’s novel by Edith Nesbit, The Railway Children is set in 1904, when three children from London move to the countryside after their father is falsely imprisoned.",
     "film:she devils on wheels": "An all-female motorcycle gang hold motorcycle races, as well as terrorize the residents of a small Florida town, and clash with an all-male rival gang of hot-riders.",
     "film:smallest shows on earth": "A celebration of the little, lost, ‘fleapit’ cinemas of East London with social historian and Radio 4 presenter Alan Dein. Alan’s fascinating talk will include a screening of The Smallest Show on Earth (1957), accompanied by some theatrical surprises along the way.",
-    "film:snow white and the seven dwarfs": "For this first feature-length Disney Classic, the studio turned to the tales of the Brothers Grimm for inspiration.",
     "film:special day": "On the day of a grand fascist parade, two isolated neighbours form a brief, intimate connection that reveals their quiet defiance and shared loneliness.",
     "film:stewart lee tells toby jones about his fave films": "Join Comedian, writer, director and filmmaker Stewart Lee and his friend and actor Toby Jones as they show clips of, and discuss, Stewart’s favourite films – a lively night of exchanges and a chance to ask your questions from the floor.",
     "film:sword in the stone": "The legend of King Arthur gets the Disney treatment in this lively animated adventure. Only someone with honor and decency can pull the sword out of a massive stone.",
@@ -81,808 +78,6 @@
     "film:zombies of mora tau and the vampire": "Zombies of Mora Tau opens our ‘season within a season’ look at the world of legendary producer Sam Katzman (1901-1973), whose speciality was low-budget genre films, and is joined by The Vampire, a stately Mexican film that predated Hammer’s Dracula by almost eight months."
   },
   "showings": [
-    {
-      "id": "garden-cinema:6644074",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "The Devils - director's cut",
-      "match_key": "devils directors cut",
-      "start": "2026-11-26T13:15:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644074.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/the-devils/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6308768.jpg",
-      "tags": [
-        "cert:18"
-      ]
-    },
-    {
-      "id": "garden-cinema:6445946",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-26T13:30:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6445946.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6490765",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Anatomy of a Murder",
-      "match_key": "anatomy of a murder",
-      "start": "2026-11-26T14:15:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6490765.TcsSection_3060731",
-      "info_url": "https://www.thegardencinema.co.uk/film/anatomy-of-a-murder/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6490736.jpg",
-      "tags": [
-        "cert:12A"
-      ]
-    },
-    {
-      "id": "garden-cinema:6439597",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "American Doctor",
-      "match_key": "american doctor",
-      "start": "2026-11-26T16:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6439597.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/american-doctor/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6439561.jpg",
-      "tags": [
-        "cert:12A"
-      ]
-    },
-    {
-      "id": "garden-cinema:6644076",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "La Bola Negra",
-      "match_key": "la bola negra",
-      "start": "2026-11-26T17:25:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644076.TcsSection_3060731",
-      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6400422",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Filipiñana",
-      "match_key": "filipinana",
-      "start": "2026-11-26T18:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6400422.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/filipinana/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6400386.jpg",
-      "tags": [
-        "cert:12A",
-        "sold-out"
-      ]
-    },
-    {
-      "id": "garden-cinema:6445948",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-26T19:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6445948.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15",
-        "sold-out"
-      ]
-    },
-    {
-      "id": "garden-cinema:6644072",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Raise the Red Lantern",
-      "match_key": "raise the red lantern",
-      "start": "2026-11-26T20:10:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644072.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/raise-the-red-lantern/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6270568.jpg",
-      "tags": [
-        "cert:PG",
-        "sold-out"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689872",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-27T10:20:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689872.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6652534",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "La Bola Negra",
-      "match_key": "la bola negra",
-      "start": "2026-11-27T10:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6652534.TcsSection_3060731",
-      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446683",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Josephine",
-      "match_key": "josephine",
-      "start": "2026-11-27T11:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446683.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/josephine/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446630.jpg",
-      "tags": [
-        "cert:18"
-      ]
-    },
-    {
-      "id": "garden-cinema:6512764",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-27T13:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512764.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446518",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Minotaur",
-      "match_key": "minotaur",
-      "start": "2026-11-27T14:30:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446518.TcsSection_3060731",
-      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689874",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Fjord",
-      "match_key": "fjord",
-      "start": "2026-11-27T14:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689874.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/fjord/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394262.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446516",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Minotaur",
-      "match_key": "minotaur",
-      "start": "2026-11-27T17:10:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446516.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6263728",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Banana Paradise",
-      "match_key": "banana paradise",
-      "start": "2026-11-27T18:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6263728.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/banana-paradise/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6266524.jpg",
-      "tags": [
-        "cert:18",
-        "sold-out"
-      ]
-    },
-    {
-      "id": "cinema-museum:14562",
-      "venue": "The Cinema Museum",
-      "category": "film",
-      "kind": "performance",
-      "title": "Ann Vickers (1933) with film historian Kim Luperi, author of Pre-Code Essentials",
-      "match_key": "ann vickers with film historian kim luperi author of pre code essentials",
-      "start": "2026-11-27T19:30:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": "£10",
-      "booking_url": "https://cinemamuseum.org.uk/scheduled/ann-vickers-1933-with-film-historian-kim-luperi-author-of-pre-code-essentials/",
-      "info_url": null,
-      "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/10/ann-vickers-poster.jpg",
-      "tags": [
-        "series:Women and Cocaine"
-      ]
-    },
-    {
-      "id": "garden-cinema:6459300",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Josephine",
-      "match_key": "josephine",
-      "start": "2026-11-27T20:50:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459300.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/josephine/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446630.jpg",
-      "tags": [
-        "cert:18"
-      ]
-    },
-    {
-      "id": "garden-cinema:6035568",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Snow White and the Seven Dwarfs",
-      "match_key": "snow white and the seven dwarfs",
-      "start": "2026-11-28T11:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6035568.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/snow-white-and-the-seven-dwarfs/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6034800.jpg",
-      "tags": [
-        "cert:U"
-      ]
-    },
-    {
-      "id": "garden-cinema:6459345",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "To Hold a Mountain",
-      "match_key": "to hold a mountain",
-      "start": "2026-11-28T12:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459345.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/to-hold-a-mountain/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394812.jpg",
-      "tags": [
-        "cert:12A"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689878",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Naza",
-      "match_key": "naza",
-      "start": "2026-11-28T13:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689878.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/naza/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6325090.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446520",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Minotaur",
-      "match_key": "minotaur",
-      "start": "2026-11-28T14:55:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446520.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689880",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Raise the Red Lantern",
-      "match_key": "raise the red lantern",
-      "start": "2026-11-28T15:15:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689880.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/raise-the-red-lantern/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6270568.jpg",
-      "tags": [
-        "cert:PG"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446522",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Minotaur",
-      "match_key": "minotaur",
-      "start": "2026-11-28T17:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446522.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6457380",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "The Innocents",
-      "match_key": "innocents",
-      "start": "2026-11-28T18:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6457380.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/the-innocents/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/961925.jpg",
-      "tags": [
-        "cert:12A"
-      ]
-    },
-    {
-      "id": "garden-cinema:6512766",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-28T19:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512766.TcsSection_3060731",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "cinema-museum:14642",
-      "venue": "The Cinema Museum",
-      "category": "film",
-      "kind": "performance",
-      "title": "Basketcase (1982)",
-      "match_key": "basketcase",
-      "start": "2026-11-28T19:30:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": "£10",
-      "booking_url": "https://cinemamuseum.org.uk/scheduled/basketcase-1982/",
-      "info_url": null,
-      "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/10/Basket-case-poster-scaled.jpg",
-      "tags": [
-        "series:Some New Kind of Kick"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446687",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Josephine",
-      "match_key": "josephine",
-      "start": "2026-11-28T20:25:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446687.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/josephine/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446630.jpg",
-      "tags": [
-        "cert:18"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689876",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "La Bola Negra",
-      "match_key": "la bola negra",
-      "start": "2026-11-28T20:40:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689876.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6035573",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Snow White and the Seven Dwarfs",
-      "match_key": "snow white and the seven dwarfs",
-      "start": "2026-11-29T11:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6035573.TcsSection_3060731",
-      "info_url": "https://www.thegardencinema.co.uk/film/snow-white-and-the-seven-dwarfs/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6034800.jpg",
-      "tags": [
-        "cert:U"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446524",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Minotaur",
-      "match_key": "minotaur",
-      "start": "2026-11-29T12:10:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446524.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "cinema-museum:14607",
-      "venue": "The Cinema Museum",
-      "category": "film",
-      "kind": "performance",
-      "title": "Programmers of Tomorrow: Film Festival All-Dayer",
-      "match_key": "programmers of tomorrow film festival all dayer",
-      "start": "2026-11-29T12:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": "£9 – £15",
-      "booking_url": "https://cinemamuseum.org.uk/scheduled/programmers-of-tomorrow-film-festival-all-dayer/",
-      "info_url": null,
-      "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/10/PoT-All-Dayer-poster.jpg",
-      "tags": [
-        "series:Cinema of Tomorrow"
-      ]
-    },
-    {
-      "id": "garden-cinema:6395113",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "To Hold a Mountain",
-      "match_key": "to hold a mountain",
-      "start": "2026-11-29T13:15:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395113.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/to-hold-a-mountain/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394812.jpg",
-      "tags": [
-        "cert:12A"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446689",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Josephine",
-      "match_key": "josephine",
-      "start": "2026-11-29T15:45:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446689.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/josephine/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446630.jpg",
-      "tags": [
-        "cert:18"
-      ]
-    },
-    {
-      "id": "garden-cinema:6446526",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-29T18:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446526.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6512768",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "Minotaur",
-      "match_key": "minotaur",
-      "start": "2026-11-29T18:30:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512768.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689884",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "La Bola Negra",
-      "match_key": "la bola negra",
-      "start": "2026-11-30T11:00:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689884.TcsSection_971",
-      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
-    {
-      "id": "garden-cinema:6689882",
-      "venue": "The Garden Cinema",
-      "category": "film",
-      "kind": "performance",
-      "title": "You Can See Everything",
-      "match_key": "you can see everything",
-      "start": "2026-11-30T11:15:00+00:00",
-      "end": null,
-      "doors": null,
-      "runtime_minutes": null,
-      "lineup": [],
-      "genre": null,
-      "price": null,
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689882.TcsSection_638",
-      "info_url": "https://www.thegardencinema.co.uk/film/you-can-see-everything/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6445799.jpg",
-      "tags": [
-        "cert:15"
-      ]
-    },
     {
       "id": "garden-cinema:6446528",
       "venue": "The Garden Cinema",
@@ -901,7 +96,8 @@
       "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
       "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
       "tags": [
-        "cert:15"
+        "cert:15",
+        "sold-out"
       ]
     },
     {
@@ -941,7 +137,7 @@
       "price": null,
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395115.TcsSection_3060731",
       "info_url": "https://www.thegardencinema.co.uk/film/to-hold-a-mountain/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394812.jpg",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6708576.jpg",
       "tags": [
         "cert:12A"
       ]
@@ -1172,7 +368,8 @@
       "info_url": "https://www.thegardencinema.co.uk/film/fitzcarraldo/",
       "image_url": "https://images.savoysystems.co.uk/GCL/6512228.jpg",
       "tags": [
-        "cert:PG"
+        "cert:PG",
+        "sold-out"
       ]
     },
     {
@@ -1232,7 +429,7 @@
       "price": null,
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395121.TcsSection_971",
       "info_url": "https://www.thegardencinema.co.uk/film/to-hold-a-mountain/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394812.jpg",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6708576.jpg",
       "tags": [
         "cert:12A"
       ]
@@ -1379,7 +576,7 @@
       "price": null,
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395117.TcsSection_638",
       "info_url": "https://www.thegardencinema.co.uk/film/to-hold-a-mountain/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394812.jpg",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6708576.jpg",
       "tags": [
         "cert:12A"
       ]
@@ -1713,7 +910,7 @@
       "price": null,
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446699.TcsSection_3060731",
       "info_url": "https://www.thegardencinema.co.uk/film/to-hold-a-mountain/",
-      "image_url": "https://images.savoysystems.co.uk/GCL/6394812.jpg",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6708576.jpg",
       "tags": [
         "cert:12A"
       ]
@@ -1737,6 +934,48 @@
       "image_url": "https://images.savoysystems.co.uk/GCL/6401732.jpg",
       "tags": [
         "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735598",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "La Bola Negra",
+      "match_key": "la bola negra",
+      "start": "2026-12-04T12:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735598.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735606",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Josephine",
+      "match_key": "josephine",
+      "start": "2026-12-04T12:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735606.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/josephine/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446630.jpg",
+      "tags": [
+        "cert:18"
       ]
     },
     {
@@ -1824,6 +1063,48 @@
       ]
     },
     {
+      "id": "garden-cinema:6735600",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-04T17:50:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735600.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735602",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Naza",
+      "match_key": "naza",
+      "start": "2026-12-04T18:10:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735602.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/naza/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6325090.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6395548",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -1845,6 +1126,27 @@
       ]
     },
     {
+      "id": "garden-cinema:6735608",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Fatherland",
+      "match_key": "fatherland",
+      "start": "2026-12-04T21:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735608.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/fatherland/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6266170.jpg",
+      "tags": [
+        "cert:12A"
+      ]
+    },
+    {
       "id": "garden-cinema:6397065",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -1862,7 +1164,8 @@
       "info_url": "https://www.thegardencinema.co.uk/film/pinocchio-2019/",
       "image_url": "https://images.savoysystems.co.uk/GCL/6394385.jpg",
       "tags": [
-        "cert:PG"
+        "cert:PG",
+        "sold-out"
       ]
     },
     {
@@ -1908,6 +1211,27 @@
       ]
     },
     {
+      "id": "garden-cinema:6617287",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-05T14:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6617287.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6543309",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -1948,8 +1272,7 @@
       "image_url": "https://images.savoysystems.co.uk/GCL/6242012.jpg",
       "tags": [
         "cert:18",
-        "intro",
-        "sold-out"
+        "intro"
       ]
     },
     {
@@ -2123,13 +1446,55 @@
       ]
     },
     {
+      "id": "garden-cinema:6735637",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "La Bola Negra",
+      "match_key": "la bola negra",
+      "start": "2026-12-06T19:25:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735637.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735639",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-06T19:40:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735639.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6395556",
       "venue": "The Garden Cinema",
       "category": "film",
       "kind": "performance",
       "title": "I See Buildings Fall Like Lightning",
       "match_key": "i see buildings fall like lightning",
-      "start": "2026-12-06T19:45:00+00:00",
+      "start": "2026-12-06T20:00:00+00:00",
       "end": null,
       "doors": null,
       "runtime_minutes": null,
@@ -2141,6 +1506,27 @@
       "image_url": "https://images.savoysystems.co.uk/GCL/6401732.jpg",
       "tags": [
         "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735744",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Fatherland",
+      "match_key": "fatherland",
+      "start": "2026-12-07T13:40:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735744.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/fatherland/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6266170.jpg",
+      "tags": [
+        "cert:12A"
       ]
     },
     {
@@ -2171,7 +1557,7 @@
       "kind": "performance",
       "title": "Maverick - The Epic Adventures of David Lean",
       "match_key": "maverick the epic adventures of david lean",
-      "start": "2026-12-07T17:45:00+00:00",
+      "start": "2026-12-07T17:30:00+00:00",
       "end": null,
       "doors": null,
       "runtime_minutes": null,
@@ -2186,13 +1572,55 @@
       ]
     },
     {
+      "id": "garden-cinema:6735742",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-07T17:50:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735742.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735740",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "La Bola Negra",
+      "match_key": "la bola negra",
+      "start": "2026-12-07T19:45:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735740.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6395562",
       "venue": "The Garden Cinema",
       "category": "film",
       "kind": "performance",
       "title": "I See Buildings Fall Like Lightning",
       "match_key": "i see buildings fall like lightning",
-      "start": "2026-12-07T20:30:00+00:00",
+      "start": "2026-12-07T20:45:00+00:00",
       "end": null,
       "doors": null,
       "runtime_minutes": null,
@@ -2202,6 +1630,27 @@
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395562.TcsSection_638",
       "info_url": "https://www.thegardencinema.co.uk/film/i-see-buildings-fall-like-lightning/",
       "image_url": "https://images.savoysystems.co.uk/GCL/6401732.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735790",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-08T15:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735790.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
       "tags": [
         "cert:15"
       ]
@@ -2228,6 +1677,48 @@
       ]
     },
     {
+      "id": "garden-cinema:6735794",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Raise the Red Lantern",
+      "match_key": "raise the red lantern",
+      "start": "2026-12-08T17:20:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735794.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/raise-the-red-lantern/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6270568.jpg",
+      "tags": [
+        "cert:PG"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735806",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "La Bola Negra",
+      "match_key": "la bola negra",
+      "start": "2026-12-08T17:45:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735806.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6395629",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -2245,7 +1736,8 @@
       "info_url": "https://www.thegardencinema.co.uk/film/i-see-buildings-fall-like-lightning/",
       "image_url": "https://images.savoysystems.co.uk/GCL/6401732.jpg",
       "tags": [
-        "cert:15"
+        "cert:15",
+        "hard-of-hearing"
       ]
     },
     {
@@ -2313,6 +1805,27 @@
       ]
     },
     {
+      "id": "garden-cinema:6735834",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-09T14:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735834.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6457438",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -2331,6 +1844,48 @@
       "image_url": "https://images.savoysystems.co.uk/GCL/6457333.jpg",
       "tags": [
         "cert:PG"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735826",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Fatherland",
+      "match_key": "fatherland",
+      "start": "2026-12-09T16:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735826.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/fatherland/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6266170.jpg",
+      "tags": [
+        "cert:12A"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735828",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Naza",
+      "match_key": "naza",
+      "start": "2026-12-09T17:40:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735828.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/naza/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6325090.jpg",
+      "tags": [
+        "cert:15"
       ]
     },
     {
@@ -2372,6 +1927,27 @@
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395631.TcsSection_638",
       "info_url": "https://www.thegardencinema.co.uk/film/i-see-buildings-fall-like-lightning/",
       "image_url": "https://images.savoysystems.co.uk/GCL/6401732.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735874",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "La Bola Negra",
+      "match_key": "la bola negra",
+      "start": "2026-12-10T12:20:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735874.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/la-bola-negra/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6314379.jpg",
       "tags": [
         "cert:15"
       ]
@@ -2484,6 +2060,174 @@
       ]
     },
     {
+      "id": "garden-cinema:6735884",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Josephine",
+      "match_key": "josephine",
+      "start": "2026-12-10T20:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735884.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/josephine/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446630.jpg",
+      "tags": [
+        "cert:18"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735882",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Minotaur",
+      "match_key": "minotaur",
+      "start": "2026-12-10T20:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735882.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/minotaur/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6446624.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6735876",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Raise the Red Lantern",
+      "match_key": "raise the red lantern",
+      "start": "2026-12-10T20:45:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735876.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/raise-the-red-lantern/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6270568.jpg",
+      "tags": [
+        "cert:PG"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511781",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Mārama",
+      "match_key": "marama",
+      "start": "2026-12-11T15:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511781.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/marama/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511734.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6543218",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Magellan",
+      "match_key": "magellan",
+      "start": "2026-12-11T15:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543218.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/magellan/",
+      "image_url": null,
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
+      "id": "garden-cinema:6459198",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "An Eye for an Eye",
+      "match_key": "eye for an eye",
+      "start": "2026-12-11T16:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459198.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/an-eye-for-an-eye/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6458488.jpg",
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511360",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "It's a Wonderful Life",
+      "match_key": "its a wonderful life",
+      "start": "2026-12-11T17:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511360.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/its-a-wonderful-life/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511284.jpg",
+      "tags": [
+        "cert:U"
+      ]
+    },
+    {
+      "id": "garden-cinema:6444940",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Persona",
+      "match_key": "persona",
+      "start": "2026-12-11T18:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444940.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/persona/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6549577.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "cinema-museum:12844",
       "venue": "The Cinema Museum",
       "category": "film",
@@ -2526,6 +2270,48 @@
       ]
     },
     {
+      "id": "garden-cinema:6444942",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Persona",
+      "match_key": "persona",
+      "start": "2026-12-12T13:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444942.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/persona/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6549577.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6543220",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Magellan",
+      "match_key": "magellan",
+      "start": "2026-12-12T15:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543220.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/magellan/",
+      "image_url": null,
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
       "id": "garden-cinema:6496104",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -2544,6 +2330,27 @@
       "image_url": "https://images.savoysystems.co.uk/GCL/6242012.jpg",
       "tags": [
         "cert:18"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511783",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Mārama",
+      "match_key": "marama",
+      "start": "2026-12-12T17:45:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511783.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/marama/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511734.jpg",
+      "tags": [
+        "cert:15"
       ]
     },
     {
@@ -2586,6 +2393,27 @@
       "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/05/All-about-my-mother-poster.jpg",
       "tags": [
         "35mm"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511362",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "It's a Wonderful Life",
+      "match_key": "its a wonderful life",
+      "start": "2026-12-12T20:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511362.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/its-a-wonderful-life/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511284.jpg",
+      "tags": [
+        "cert:U"
       ]
     },
     {
@@ -2675,6 +2503,69 @@
       ]
     },
     {
+      "id": "garden-cinema:6459200",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "An Eye for an Eye",
+      "match_key": "eye for an eye",
+      "start": "2026-12-13T17:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459200.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/an-eye-for-an-eye/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6458488.jpg",
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
+      "id": "garden-cinema:6444944",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Persona",
+      "match_key": "persona",
+      "start": "2026-12-13T19:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444944.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/persona/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6549577.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511785",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Mārama",
+      "match_key": "marama",
+      "start": "2026-12-13T19:45:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511785.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/marama/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511734.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
       "id": "garden-cinema:6498850",
       "venue": "The Garden Cinema",
       "category": "film",
@@ -2717,6 +2608,48 @@
       ]
     },
     {
+      "id": "garden-cinema:6459202",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "An Eye for an Eye",
+      "match_key": "eye for an eye",
+      "start": "2026-12-14T15:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459202.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/an-eye-for-an-eye/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6458488.jpg",
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511364",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "It's a Wonderful Life",
+      "match_key": "its a wonderful life",
+      "start": "2026-12-14T17:20:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511364.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/its-a-wonderful-life/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511284.jpg",
+      "tags": [
+        "cert:U"
+      ]
+    },
+    {
       "id": "cinema-museum:14243",
       "venue": "The Cinema Museum",
       "category": "film",
@@ -2734,6 +2667,69 @@
       "info_url": null,
       "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/09/The-Smallest-Show-on-Earth-poster.jpg",
       "tags": []
+    },
+    {
+      "id": "garden-cinema:6511366",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "It's a Wonderful Life",
+      "match_key": "its a wonderful life",
+      "start": "2026-12-15T15:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511366.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/its-a-wonderful-life/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511284.jpg",
+      "tags": [
+        "cert:U"
+      ]
+    },
+    {
+      "id": "garden-cinema:6444946",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Persona",
+      "match_key": "persona",
+      "start": "2026-12-15T15:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444946.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/persona/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6549577.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6543222",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Magellan",
+      "match_key": "magellan",
+      "start": "2026-12-15T17:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543222.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/magellan/",
+      "image_url": null,
+      "tags": [
+        "cert:Rating TBC"
+      ]
     },
     {
       "id": "garden-cinema:6496131",
@@ -2754,6 +2750,69 @@
       "image_url": "https://images.savoysystems.co.uk/GCL/6242012.jpg",
       "tags": [
         "cert:18"
+      ]
+    },
+    {
+      "id": "garden-cinema:6543224",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Magellan",
+      "match_key": "magellan",
+      "start": "2026-12-16T14:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543224.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/magellan/",
+      "image_url": null,
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511787",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Mārama",
+      "match_key": "marama",
+      "start": "2026-12-16T18:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511787.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/marama/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511734.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6459204",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "An Eye for an Eye",
+      "match_key": "eye for an eye",
+      "start": "2026-12-16T18:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459204.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/an-eye-for-an-eye/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6458488.jpg",
+      "tags": [
+        "cert:Rating TBC"
       ]
     },
     {
@@ -2779,6 +2838,69 @@
       ]
     },
     {
+      "id": "garden-cinema:6511368",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "It's a Wonderful Life",
+      "match_key": "its a wonderful life",
+      "start": "2026-12-16T20:15:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511368.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/its-a-wonderful-life/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511284.jpg",
+      "tags": [
+        "cert:U"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511370",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "It's a Wonderful Life",
+      "match_key": "its a wonderful life",
+      "start": "2026-12-17T15:10:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511370.TcsSection_638",
+      "info_url": "https://www.thegardencinema.co.uk/film/its-a-wonderful-life/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511284.jpg",
+      "tags": [
+        "cert:U"
+      ]
+    },
+    {
+      "id": "garden-cinema:6459206",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "An Eye for an Eye",
+      "match_key": "eye for an eye",
+      "start": "2026-12-17T15:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459206.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/an-eye-for-an-eye/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6458488.jpg",
+      "tags": [
+        "cert:Rating TBC"
+      ]
+    },
+    {
       "id": "cinema-museum:13076",
       "venue": "The Cinema Museum",
       "category": "film",
@@ -2797,6 +2919,48 @@
       "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/09/Hollywood-or-Bust-poster.png",
       "tags": [
         "series:I’ll Say She Is!"
+      ]
+    },
+    {
+      "id": "garden-cinema:6444948",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Persona",
+      "match_key": "persona",
+      "start": "2026-12-17T20:30:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444948.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/persona/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6549577.jpg",
+      "tags": [
+        "cert:15"
+      ]
+    },
+    {
+      "id": "garden-cinema:6511789",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "Mārama",
+      "match_key": "marama",
+      "start": "2026-12-17T20:45:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511789.TcsSection_971",
+      "info_url": "https://www.thegardencinema.co.uk/film/marama/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6511734.jpg",
+      "tags": [
+        "cert:15"
       ]
     },
     {
@@ -3597,6 +3761,48 @@
       "image_url": "https://cinemamuseum.org.uk/wp-content/uploads/2026/04/Cinema-Paradiso-Poster.jpg",
       "tags": [
         "series:Ghost Light Cinema"
+      ]
+    },
+    {
+      "id": "garden-cinema:6711705",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "The Tale of the Princess Kaguya",
+      "match_key": "tale of the princess kaguya",
+      "start": "2027-01-16T11:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6711705.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/the-tale-of-the-princess-kaguya/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6710014.jpg",
+      "tags": [
+        "cert:U"
+      ]
+    },
+    {
+      "id": "garden-cinema:6711772",
+      "venue": "The Garden Cinema",
+      "category": "film",
+      "kind": "performance",
+      "title": "The Tale of the Princess Kaguya",
+      "match_key": "tale of the princess kaguya",
+      "start": "2027-01-17T11:00:00+00:00",
+      "end": null,
+      "doors": null,
+      "runtime_minutes": null,
+      "lineup": [],
+      "genre": null,
+      "price": null,
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6711772.TcsSection_3060731",
+      "info_url": "https://www.thegardencinema.co.uk/film/the-tale-of-the-princess-kaguya/",
+      "image_url": "https://images.savoysystems.co.uk/GCL/6710014.jpg",
+      "tags": [
+        "cert:U"
       ]
     },
     {
